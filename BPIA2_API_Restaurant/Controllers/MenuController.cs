@@ -2,11 +2,13 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
+using BPIA2_API_Restaurant;
+using BPIA2_API_Restaurant.DTOs;
+using BPIA2_API_Restaurant.Models;
+using Humanizer;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using BPIA2_API_Restaurant;
-using BPIA2_API_Restaurant.Models;
 
 namespace BPIA2_API_Restaurant.Controllers
 {
@@ -76,8 +78,23 @@ namespace BPIA2_API_Restaurant.Controllers
         // POST: api/Menu
         // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
         [HttpPost]
-        public async Task<ActionResult<Menu>> PostMenu(Menu menu)
+        public async Task<ActionResult<Menu>> PostMenu(MenuReadDto menuDto)
         {
+            var articleIds = menuDto.Articles.Select(a => a.Id).ToList();
+
+            var articles = await _context.Articles
+            .Where(a => articleIds.Contains(a.Id))
+            .ToListAsync();
+
+            var menu = new Menu
+            {
+                Nom = menuDto.Nom,
+                PrixHT = menuDto.PrixHT,
+                PrixTTC = menuDto.PrixTTC,
+                TauxTva = menuDto.TauxTva,
+                Articles = articles
+            };
+
             _context.Menus.Add(menu);
             await _context.SaveChangesAsync();
 
