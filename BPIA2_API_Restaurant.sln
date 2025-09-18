@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BPIA2_API_Restaurant", "BPIA2_API_Restaurant\BPIA2_API_Restaurant.csproj", "{BCE1AF82-E7C9-4FF9-81E3-720E32393E5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BCE1AF82-E7C9-4FF9-81E3-720E32393E5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE1AF82-E7C9-4FF9-81E3-720E32393E5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE1AF82-E7C9-4FF9-81E3-720E32393E5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE1AF82-E7C9-4FF9-81E3-720E32393E5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17CB114D-BBE9-489D-987C-6BB179EA17DB}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@BPIA2_API_Restaurant_HostAddress = http://localhost:5013
+
+GET {{BPIA2_API_Restaurant_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

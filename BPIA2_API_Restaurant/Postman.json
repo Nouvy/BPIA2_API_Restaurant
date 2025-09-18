@@ -1,0 +1,410 @@
+{
+    "info": {
+        "name": "API Restaurant",
+        "description": "Documentation pour l'API REST du restaurant",
+        "version": "1.0"
+    },
+    "item": [
+        {
+            "name": "Article",
+            "item": [
+                {
+                    "name": "GET /api/Article",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Article",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Article" ]
+                        }
+                    }
+                },
+                {
+                    "name": "GET /api/Article/{id}",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Article/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Article", "1" ]
+                        }
+                    }
+                },
+                {
+                    "name": "POST /api/Article",
+                    "request": {
+                        "method": "POST",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Article",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Article" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"Article Name\", \"price\": 10.5 }"
+                        }
+                    }
+                },
+                {
+                    "name": "PUT /api/Article/{id}",
+                    "request": {
+                        "method": "PUT",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Article/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Article", "1" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"Updated Article\", \"price\": 12.5 }"
+                        }
+                    }
+                },
+                {
+                    "name": "DELETE /api/Article/{id}",
+                    "request": {
+                        "method": "DELETE",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Article/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Article", "1" ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Commande",
+            "item": [
+                {
+                    "name": "GET /api/Commande",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Commande",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Commande" ]
+                        }
+                    }
+                },
+                {
+                    "name": "GET /api/Commande/{id}",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Commande/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Commande", "1" ]
+                        }
+                    }
+                },
+                {
+                    "name": "POST /api/Commande",
+                    "request": {
+                        "method": "POST",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Commande",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Commande" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"userId\": 1, \"status\": \"Pending\" }"
+                        }
+                    }
+                },
+                {
+                    "name": "PUT /api/Commande/{id}",
+                    "request": {
+                        "method": "PUT",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Commande/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Commande", "1" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"status\": \"Completed\" }"
+                        }
+                    }
+                },
+                {
+                    "name": "DELETE /api/Commande/{id}",
+                    "request": {
+                        "method": "DELETE",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Commande/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Commande", "1" ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Menu",
+            "item": [
+                {
+                    "name": "GET /api/Menu",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Menu",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Menu" ]
+                        }
+                    }
+                },
+                {
+                    "name": "GET /api/Menu/{id}",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Menu/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Menu", "1" ]
+                        }
+                    }
+                },
+                {
+                    "name": "POST /api/Menu",
+                    "request": {
+                        "method": "POST",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Menu",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Menu" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"New Menu\", \"price\": 20.0 }"
+                        }
+                    }
+                },
+                {
+                    "name": "PUT /api/Menu/{id}",
+                    "request": {
+                        "method": "PUT",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Menu/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Menu", "1" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"Updated Menu\", \"price\": 25.0 }"
+                        }
+                    }
+                },
+                {
+                    "name": "DELETE /api/Menu/{id}",
+                    "request": {
+                        "method": "DELETE",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Menu/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Menu", "1" ]
+                        }
+                    }
+                }
+            ]
+        },
+        {
+            "name": "Table",
+            "item": [
+                {
+                    "name": "GET /api/Table",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Table",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Table" ]
+                        }
+                    }
+                },
+                {
+                    "name": "GET /api/Table/{id}",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Table/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Table", "1" ]
+                        }
+                    }
+                },
+                {
+                    "name": "POST /api/Table",
+                    "request": {
+                        "method": "POST",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Table",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Table" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"number\": 5, \"capacity\": 4 }"
+                        }
+                    }
+                },
+                {
+                    "name": "PUT /api/Table/{id}",
+                    "request": {
+                        "method": "PUT",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Table/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Table", "1" ]
+                        },
+                        {
+                            "name": "PUT /api/Table/{id}",
+                            "request": {
+                                "method": "PUT",
+                                "url": {
+                                    "raw": "http://localhost:5000/api/Table/1",
+                                    "protocol": "http",
+                                    "host": [ "localhost" ],
+                                    "port": "5000",
+                                    "path": [ "api", "Table", "1" ]
+                                },
+                                "body": {
+                                    "mode": "raw",
+                                    "raw": "{ \"number\": 6, \"capacity\": 4 }"
+                                }
+                            }
+                        },
+                        {
+                            "name": "DELETE /api/Table/{id}",
+                            "request": {
+                                "method": "DELETE",
+                                "url": {
+                                    "raw": "http://localhost:5000/api/Table/1",
+                                    "protocol": "http",
+                                    "host": [ "localhost" ],
+                                    "port": "5000",
+                                    "path": [ "api", "Table", "1" ]
+                                }
+                            }
+                        }
+            ]
+        },
+        {
+            "name": "Utilisateur",
+            "item": [
+                {
+                    "name": "GET /api/Utilisateur",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Utilisateur",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Utilisateur" ]
+                        }
+                    }
+                },
+                {
+                    "name": "GET /api/Utilisateur/{id}",
+                    "request": {
+                        "method": "GET",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Utilisateur/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Utilisateur", "1" ]
+                        }
+                    }
+                },
+                {
+                    "name": "POST /api/Utilisateur",
+                    "request": {
+                        "method": "POST",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Utilisateur",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Utilisateur" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"John Doe\", \"email\": \"john@example.com\", \"role\": \"Admin\" }"
+                        }
+                    }
+                },
+                {
+                    "name": "PUT /api/Utilisateur/{id}",
+                    "request": {
+                        "method": "PUT",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Utilisateur/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Utilisateur", "1" ]
+                        },
+                        "body": {
+                            "mode": "raw",
+                            "raw": "{ \"name\": \"John Updated\", \"email\": \"john.updated@example.com\", \"role\": \"Manager\" }"
+                        }
+                    }
+                },
+                {
+                    "name": "DELETE /api/Utilisateur/{id}",
+                    "request": {
+                        "method": "DELETE",
+                        "url": {
+                            "raw": "http://localhost:5000/api/Utilisateur/1",
+                            "protocol": "http",
+                            "host": [ "localhost" ],
+                            "port": "5000",
+                            "path": [ "api", "Utilisateur", "1" ]
+                        }
+                    }
+                }
+            ]
+        }
+    ]
+}
