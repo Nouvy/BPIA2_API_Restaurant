@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-using BPIA2_API_Restaurant;
+using BPIA2_API_Restaurant.Data;
 using BPIA2_API_Restaurant.DTOs;
 using BPIA2_API_Restaurant.Models;
 using Humanizer;

@@ -5,8 +5,8 @@ using System.Threading.Tasks;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
-using BPIA2_API_Restaurant;
 using BPIA2_API_Restaurant.Models;
+using BPIA2_API_Restaurant.Data;
 
 namespace BPIA2_API_Restaurant.Controllers
 {

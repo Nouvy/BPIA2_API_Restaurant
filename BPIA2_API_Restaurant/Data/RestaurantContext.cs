@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 using BPIA2_API_Restaurant.Models;
 using Microsoft.EntityFrameworkCore;
 
-namespace BPIA2_API_Restaurant
+namespace BPIA2_API_Restaurant.Data
 {
     public class RestaurantContext : DbContext
     {
